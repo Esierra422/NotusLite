@@ -1,18 +1,18 @@
 # NotusLite
 Notusapp.com but little.
 
-#ROADMAP
+# ROADMAP
 
-## bare bones
+### bare bones
 - webcam toggle
 - voice toggle
 - text channel on streams
 
-## features
+### features
 - screen sharing
 - collaborative notebook
 - collaborative whiteboard
 - groupchats
 
-## future
+### future
 - style black and yellow color scheme
